@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-labelledby="cc-pearl-frost-title">
+  <title id="cc-pearl-frost-title">Pixel Control Center</title>
+  <defs>
+    <linearGradient id="cc-pearl-frost" x1="155" y1="225" x2="864" y2="809" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".35" stop-color="#e1edf5"/>
+      <stop offset=".54" stop-color="#b7c4dd"/>
+      <stop offset=".93" stop-color="#6c7890"/>
+    </linearGradient>
+    <linearGradient id="cc-pearl-frost-ears" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0" stop-color="#a5b3ca"/>
+      <stop offset=".6" stop-color="#6c7890"/>
+      <stop offset="1" stop-color="#475268"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#cc-pearl-frost-ears)" d="M66 320 C-44 180 158 -6 283 104 C177 145 110 240 66 320 Z M958 320 C1068 180 866 -6 741 104 C847 145 914 240 958 320 Z"/>
+  <path fill="url(#cc-pearl-frost)" d="M512 133 C755 133 974 316 974 581 C974 826 765 940 512 940 C259 940 50 826 50 581 C50 316 269 133 512 133 Z"/>
+  <path fill="#252b38" d="M177 631 C159 569 186 465 285 398 C376 336 481 407 411 544 C352 661 223 733 177 631 Z M847 631 C865 569 838 465 739 398 C648 336 543 407 613 544 C672 661 801 733 847 631 Z M433.98 680.68 C433.98 638.38 590.02 638.38 590.02 680.68 Q590.02 718.28 532.68 753.06 Q512 767.16 491.32 753.06 Q433.98 718.28 433.98 680.68 Z"/>
+  <path fill="url(#cc-pearl-frost)" d="M282 495 C282 473.46 299.46 456 321 456 C342.54 456 360 473.46 360 495 C360 516.54 342.54 534 321 534 C299.46 534 282 516.54 282 495 Z M742 495 C742 473.46 724.54 456 703 456 C681.46 456 664 473.46 664 495 C664 516.54 681.46 534 703 534 C724.54 534 742 516.54 742 495 Z"/>
+</svg>

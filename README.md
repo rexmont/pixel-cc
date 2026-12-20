@@ -1,0 +1,45 @@
+<p align="center">
+  <a href="https://pixelcc.app/"><img src="assets/pixel-cc.svg" alt="" width="96" height="96"></a>
+</p>
+<h1 align="center"><a href="https://pixelcc.app/">Pixel Control Center</a></h1>
+<p align="center"><strong>The control center your Thor deserves.</strong></p>
+<p align="center">Make your second screen your own with animated fans, custom colors, and the controls you use most.</p>
+
+<p align="center">
+  <a href="https://pixelcc.app/join"><strong>Get Supporter Edition</strong></a>
+  · <a href="https://github.com/rexmont/pixel-cc/releases">Free Edition releases</a>
+  · <a href="https://pixelcc.app/">Watch the film</a>
+</p>
+
+Pixel Control Center is in development for the **AYN Thor on stock firmware**. The first Free APK will appear here when it’s ready. This repository hosts Free Edition downloads and issue reports. The app source is private.
+
+## Make the lower screen yours
+
+- **Give your fan some character.** When your Thor’s fan speeds up, so do the goldfish. Hold the fan to try pixel cats, toucans or another design. Tap it to change cooling.
+- **Make a palette.** Start with a preset, fine-tune the colors, then save your own. Match the stick lights to your screen or give each one a different color.
+- **Keep shortcuts within reach.** Put the controls you use most up front. Switch button layouts, adjust either screen or open an app on the display you choose.
+- **See how your game is running.** Check frame rate, temperature, power use and live CPU, GPU and memory graphs at a glance.
+- **Lightweight by design.** The GPU spins the fan. Performance sampling pauses when the panel is hidden or the lower screen is off.
+
+## Free and Supporter editions
+
+| Edition | How to get it at launch | Updates |
+| --- | --- | --- |
+| Free | [GitHub Releases](https://github.com/rexmont/pixel-cc/releases) | Public Free APKs |
+| Supporter | [Pixel Guide membership or a standalone Pixel Control Center license](https://pixelcc.app/join) | Private Supporter downloads |
+
+A paid Pixel Guide Patreon membership will include Pixel Guide, Pixel Run and Pixel Control Center at launch. For the standalone edition, activate Pixel Control Center with the license key from your Creem receipt.
+
+## Install on AYN Thor
+
+1. Download the APK for your edition and open it on your Thor. Approve installation in Android.
+2. Open Pixel CC. It appears on the lower display. In Supporter Edition, sign in with Patreon or enter your license key.
+3. To open Pixel CC with the physical AYN button, choose **Set up** and enable **Pixel CC · AYN button** in Android Accessibility. Choose **Keep TCC** to leave the button alone.
+
+You can change the shortcut later in **Settings → AYN button**. The optional service handles only the Thor’s AYN key. It never records keystrokes or reads screen content. Turning the service off or uninstalling Pixel CC brings back Thor Control Center.
+
+Use **Settings → Updates** to check for a new version. Install updates over your existing app to keep your palettes and preferences.
+
+---
+
+[Website](https://pixelcc.app/) · [Supporter Edition](https://pixelcc.app/join) · [Report a bug or request a feature](https://github.com/rexmont/pixel-cc/issues)
