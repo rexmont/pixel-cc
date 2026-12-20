@@ -23,10 +23,16 @@ Pixel Control Center is in development for the **AYN Thor on stock firmware**. T
 
 ## Free and Supporter editions
 
-| Edition | How to get it at launch | Updates |
+Both editions include the dashboard, screen controls, shortcut row and app launcher. Each edition has its own APK and update channel.
+
+| | Free | Supporter |
 | --- | --- | --- |
-| Free | [GitHub Releases](https://github.com/rexmont/pixel-cc/releases) | Public Free APKs |
-| Supporter | [Pixel Guide membership or a standalone Pixel Control Center license](https://pixelcc.app/join) | Private Supporter downloads |
+| Fan designs | Jade and Wildfire | Full collection |
+| Appearance | Original palette | Presets, custom colors and saved palettes |
+| Activation | None | Patreon sign-in or a Pixel Control Center license key |
+| Updates | [GitHub Releases](https://github.com/rexmont/pixel-cc/releases) | Private Supporter downloads |
+
+Tap **Upgrade** in Free to see [Supporter options](https://pixelcc.app/join). Install the Supporter APK to activate your membership or key.
 
 A paid Pixel Guide Patreon membership will include Pixel Guide, Pixel Run and Pixel Control Center at launch. For the standalone edition, activate Pixel Control Center with the license key from your Creem receipt.
 
